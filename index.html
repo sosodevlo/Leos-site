@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LEOS Concierge</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="brand">LEOS</div>
+      <nav class="nav">
+        <a href="#services">Services</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <h1>Conciergerie de luxe — France & Worldwide</h1>
+        <p>Hôtels, restaurants, chauffeurs, villas, jets privés, expériences VIP. Dis-moi ton besoin, je m’occupe de tout.</p>
+        <div class="buttons">
+          <a class="btn" href="#contact">Demander une réservation</a>
+          <a class="btn btn-ghost" href="#services">Voir les services</a>
+        </div>
+      </section>
+
+      <section id="services" class="section">
+        <h2>Services</h2>
+        <div class="grid">
+          <div class="card">Hôtels 5★ & suites</div>
+          <div class="card">Restaurants & tables VIP</div>
+          <div class="card">Chauffeurs & sécurité</div>
+          <div class="card">Villas & yachts</div>
+          <div class="card">Jets privés</div>
+          <div class="card">Événements & nightlife</div>
+        </div>
+      </section>
+
+      <section id="destinations" class="section">
+        <h2>Destinations</h2>
+        <p>Cannes • Saint-Tropez • Monaco • Paris • Dubai • Worldwide</p>
+      </section>
+
+      <section id="contact" class="section">
+        <h2>Contact</h2>
+        <form class="form" onsubmit="return handleSubmit(event)">
+          <input type="text" id="name" placeholder="Nom" required />
+          <input type="email" id="email" placeholder="Email" required />
+          <textarea id="message" placeholder="Ta demande (dates, ville, budget, préférences…)" required></textarea>
+          <button class="btn" type="submit">Envoyer</button>
+          <p id="status" class="status"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>© <span id="year"></span> LEOS Concierge</div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
